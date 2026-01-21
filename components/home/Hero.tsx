@@ -2,11 +2,11 @@
 
 import Image from "next/image";
 
-const imgHeroImage = "http://localhost:3845/assets/165ee7d25aaa1ec326954f0a55ec1beae03b4687.png";
+const imgHeroImage = "/assets/2e33c9db9fff4a51dccd39906f8e24410f5ca5e5.png";
 
 export default function Hero() {
   return (
-    <section className="relative w-full overflow-hidden">
+    <section className="relative w-full h-[720px] overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0" aria-hidden="true">
         <div className="absolute inset-0 bg-dark" />
@@ -20,7 +20,7 @@ export default function Hero() {
       </div>
 
       {/* Content Container - Centered horizontally, positioned from top */}
-      <div className="relative z-20 flex items-start justify-center py-[192px] min-h-screen">
+      <div className="relative z-20 h-full flex items-start justify-center pt-[96px]">
         <div className="flex flex-col gap-[40px] items-start w-full max-w-[748px] px-0">
           {/* Text Container */}
           <div className="flex flex-col gap-[16px] items-start">
